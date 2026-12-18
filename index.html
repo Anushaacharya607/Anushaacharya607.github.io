@@ -1,247 +1,324 @@
-<!DOCTYPE HTML>
-<!--
-	Massively by HTML5 UP
-	html5up.net | @ajlkn
-	Free for personal and commercial use under the CCA 3.0 license (html5up.net/license)
--->
-<html>
-	<head>
-		<title>Anusha Acharya</title>
-		<meta charset="utf-8" />
-		<meta name="viewport" content="width=device-width, initial-scale=1, user-scalable=no" />
-		<link rel="stylesheet" href="assets/css/main.css" />
-		<noscript><link rel="stylesheet" href="assets/css/noscript.css" /></noscript>
-	</head>
-	<body class="is-preload">
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Anusha Acharya | PhD Student at Rochester Institute of Technology</title>
+  <meta name="description" content="Anusha Acharya is a third-year PhD student at Rochester Institute of Technology (RIT) researching reliable, label-efficient video understanding, multimodal learning, and weakly supervised video anomaly detection. CVPR 2026, ICLR 2027.">
+  <meta name="author" content="Anusha Acharya">
+  <link rel="canonical" href="https://anushaacharya607.github.io/">
 
-		<!-- Wrapper -->
-			<div id="wrapper" class="fade-in">
+  <!-- Link previews (LinkedIn, Slack, X, etc.) -->
+  <meta property="og:type" content="profile">
+  <meta property="og:title" content="Anusha Acharya | PhD Student at RIT">
+  <meta property="og:description" content="Reliable, label-efficient video understanding. CVPR 2026 · ICLR 2027.">
+  <meta property="og:url" content="https://anushaacharya607.github.io/">
+  <meta property="og:image" content="https://anushaacharya607.github.io/assets/img/anusha.jpg">
+  <meta name="twitter:card" content="summary">
 
-				<!-- Intro -->
-					<div id="intro">
-						<h1>Namaste
-						</h1>
-						<!-- <p>Hello<a href="https://twitter.com/ajlkn">@ajlkn</a> for <a href="https://html5up.net">HTML5 UP</a><br />
-						and released for free under the <a href="https://html5up.net/license">Creative Commons license</a>.</p> -->
-						<p>My name is Anusha Acharya. I am currently pursuing bachelors degree in Mechanical Engineering.<br />
-						Feel free to take a look at my recent projects. </p>
-						<ul class="actions">
-							<li><a href="#header" class="button icon solid solo fa-arrow-down scrolly">Continue</a></li>
-						</ul>
-					</div>
+  <!-- Structured data so search engines know who this page is about -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Person",
+    "name": "Anusha Acharya",
+    "url": "https://anushaacharya607.github.io/",
+    "image": "https://anushaacharya607.github.io/assets/img/anusha.jpg",
+    "jobTitle": "PhD Student",
+    "affiliation": { "@type": "CollegeOrUniversity", "name": "Rochester Institute of Technology" },
+    "alumniOf": { "@type": "CollegeOrUniversity", "name": "Pulchowk Campus, Institute of Engineering, Tribhuvan University" },
+    "knowsAbout": ["Video Understanding", "Video Anomaly Detection", "Weakly Supervised Learning", "Multimodal Learning", "Vision-Language Models", "Uncertainty Estimation"],
+    "sameAs": ["https://www.linkedin.com/in/anusha607", "https://github.com/anushaacharya607"]
+  }
+  </script>
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
 
-				<!-- Header -->
-					<header id="header">
-						<a href="index.html" class="logo">My Projects</a>
-					</header>
+  <header class="topbar">
+    <div class="topbar-inner">
+      <a class="brand" href="#about">Anusha Acharya</a>
+      <nav aria-label="Sections">
+        <a href="#news">News</a>
+        <a href="#publications">Publications</a>
+        <a href="#research">Research</a>
+        <!-- <a href="#journey">Journey</a> -->
+        <a href="#teaching">Teaching</a>
+        <a href="assets/files/Anusha_Acharya_CV.pdf">CV</a>
+      </nav>
+    </div>
+  </header>
 
-				<!-- Nav -->
-					<nav id="nav">
-						<ul class="links">
-							<li class="active"><a href="index.html">CFD Based</a></li>
-							<!-- <li><a href="generic.html">Generic Page</a></li>
-							<li><a href="elements.html">Elements Reference</a></li> -->
-						</ul>
-						<ul class="icons">
-							<li><a href="#" class="icon brands fa-linkedin"><span class="label">Linkedin</span></a></li>
-							<li><a href="#" class="icon brands fa-facebook-f"><span class="label">Facebook</span></a></li>
-							<li><a href="#" class="icon brands fa-instagram"><span class="label">Instagram</span></a></li>
-							<li><a href="#" class="icon brands fa-github"><span class="label">GitHub</span></a></li>
-						</ul>
-					</nav>
+  <main id="main">
 
-				<!-- Main -->
-					<div id="main">
+    <!-- ============ ABOUT ============ -->
+    <section id="about" class="hero">
+      <div class="hero-head">
+        <h1>Anusha Acharya</h1>
+        <p class="eyebrow">PhD Student · Rochester, NY</p>
+        <p class="lede">
+          Building AI that understands video <em>reliably</em>, even when labels are scarce.
+        </p>
+      </div>
+      <div class="hero-text">
+        <p>
+          I'm a third-year PhD student in Computing and Information Science at
+          <a href="https://www.rit.edu/">Rochester Institute of Technology</a>. I'm advised by
+          <a href="https://www.rit.edu/mining/directory">Dr. Xumin Liu</a> and work in
+          collaboration with Dr. Qi Yu's Machine Learning and Data Intensive Computing
+          Lab<!-- TODO: link lab page -->.
+        </p>
+        <p>
+          <!-- DRAFT research statement: to be refined -->
+          I work on reliable, label-efficient video understanding: teaching models to find
+          rare, critical events in long videos from weak supervision alone. Recent work includes
+          <strong>ICLR 2027</strong> and <strong>CVPR 2026</strong> papers on selective
+          knowledge distillation from vision–language models and uncertainty-guided segment
+          exploration for <strong>weakly supervised video anomaly detection</strong>.
+          My ongoing research focuses on <strong>multimodal learning for video anomaly
+          detection</strong>, spanning both weakly supervised models and multimodal LLMs.
+        </p>
+        <p>
+          Before my PhD, I studied Mechanical Engineering at Pulchowk Campus in Nepal
+          and spent two years as an R&amp;D engineer bringing
+          machine learning into production learning platforms.
+        </p>
+        <ul class="links">
+          <li><a href="mailto:aa6301@rit.edu">Email</a></li>
+          <li><a href="https://www.linkedin.com/in/anusha607">LinkedIn</a></li>
+          <li><a href="https://github.com/anushaacharya607">GitHub</a></li>
+          <li><a href="assets/files/Anusha_Acharya_CV.pdf">CV (PDF)</a></li>
+          <!-- TODO: add Google Scholar link once the profile is set up -->
+        </ul>
+        <aside class="callout" aria-label="Collaboration">
+          <p>I'm open to collaborations on <strong>anomaly detection</strong> and
+          <strong>understanding multimodal LLMs (MLLMs)</strong>. I'm especially excited about
+          MLLM attention, fine-tuning, the unequal contribution of different modality tokens in
+          MLLMs, and audio-visual LLMs in general. Feel free to
+          <a href="mailto:aa6301@rit.edu">reach out</a>!</p>
+        </aside>
+      </div>
+      <figure class="hero-photo">
+        <img src="assets/img/anusha.jpg" width="640" height="800"
+             alt="Portrait of Anusha Acharya">
+        <figcaption class="seeking">
+          <strong>🔍 Actively seeking</strong> Research Scientist, Applied Scientist, and ML Engineer
+          internships starting <strong>Summer 2027</strong>.
+        </figcaption>
+      </figure>
+    </section>
 
-						<!-- Featured Post -->
-							<article class="post featured">
-								<header class="major">
-									<span class="date">February 27, 2020</span>
-									<!-- <h2><a href="#">Design of Spiral casing<br />
-									massive headline</a></h2> -->
-									<h2>Design of Spiral Casing</h2>
-									<p>	ABSTRACT<br />
-										Spiral casing is an important part of Francis turbine for even
-										 distribution of kinetic energy of water. In spiral casing angular momentum of fluid entering into the guide vane and runner is 
-										 constant. Stay ring is responsible for mechanical strain of spiral casing and it provides guidance to the water through stay vanes.
-										 In this project, the design of spiral casing has been done with the given value of Head, Flow rate and Rotational speed.
-										 The area of flow of spiral casing is decreased uniformly in order to keep velocity constant. Among the many design approaches for
-										 spiral casing F.de Siervo and F.de Leva Method is used as basis for our design. The design is based on the potential axis
-										 symmetric flow assumption. This design is done using SOLIDWORKS while simulation and analysis of design is done using ANSYS. 
-										 The assumption for the conservation of the angular momentum is verified using CFD.
-									</p>
-								</header>
-								<a href="#" class="image main"><img src="images/spiral.jpg" alt="" /></a>
-								<!-- <ul class="actions special">
-									<li><a href="#" class="button large">Full Story</a></li>
-								</ul> -->
-							</article>
+    <!-- ============ NEWS ============ -->
+    <section id="news">
+      <h2>News</h2>
+      <ul class="news">
+        <li class="feature">
+          <time datetime="2026-12-17">Dec 17, 2026</time>
+          <div>
+            <p class="news-tag">★ Accepted to ICLR 2027</p>
+            <h3>DisCo: Distillation via Conflict for Weakly Supervised Video Anomaly Detection</h3>
+            <!-- TODO: add paper link when available -->
+          </div>
+        </li>
+        <li class="feature">
+          <time datetime="2026-02-21">Feb 21, 2026</time>
+          <div>
+            <p class="news-tag">★ Accepted to CVPR 2026</p>
+            <h3><a href="https://openaccess.thecvf.com/content/CVPR2026/html/Acharya_The_Road_Less_Seen_Segment_Exploration_for_Weakly_Supervised_Video_CVPR_2026_paper.html">The Road Less Seen: Segment Exploration for Weakly Supervised Video Anomaly Detection</a></h3>
+          </div>
+        </li>
+        <li>
+          <time>Jan 2026</time>
+          <span>I taught <em>CSCI 620: Introduction to Big Data</em> at RIT as Adjunct Faculty.</span>
+        </li>
+        <li>
+          <time datetime="2025-05-10">May 10, 2025</time>
+          <span>Passed my <strong>Research Potential Assessment (RPA)</strong>.</span>
+        </li>
+        <li>
+          <time>Aug 2024</time>
+          <span>Started my PhD at RIT with Dr. Xumin Liu.</span>
+        </li>
+      </ul>
+    </section>
 
-						<!-- Posts -->
-							<section class="posts">
-								<article>
-									<header>
-										<span class="date">7/17/2020</span>
-										<h2><a href="#">Steady flow past a cylinder at<br />
-										Low Reynold's number </a></h2>
-									</header>
-									<a href="#" class="image fit"><img src="images/cy_low_re.png" alt="" /></a>
-									<p>When steady flow at very low Reynold's number passes through a cylinder, we observe
-										drop in pressure as well as velocity as flow past the cylinder. Viscous effect is very significant
-										in this region and thus, Bernoulli equation is not satisfied. Overall loss of energy is manifested by low pressure behind the cylinder,
-										which results in net pressure force known as drag.
-									</p>
-									<!-- <ul class="actions special">
-										<li><a href="#" class="button">Full Story</a></li>
-									</ul> -->
-								</article>
-								<article>
-									<header>
-										<span class="date">7/12/2019</span>
-										<h2><a href="#">Effect of changing geometric parameters in<br/>
-											Venturimeter
-									     </a></h2>
-									</header>
-									<a href="#" class="image fit"><img src="images/ven.jpg" alt="" /></a>
-									<p>Venturimeter is an obstruction type flowmeter which is used to measure flowrate in pipes. 
-									 Computational Fluid Dynamics (CFD) technique is used to analyze effect of different geometrical parameters on pressure drop in venturimeter.
-									 It is observed that at constant convergent cone angle, the pressure drop at first increases with increase in divergent cone angle,
-									 becomes maximum and then decreases sharply.</p>
-									<!-- <ul class="actions special">
-										<li><a href="#" class="button">Full Story</a></li>
-									</ul> -->
-								</article>
-								<!-- <article>
-									<header>
-										<span class="date">April 18, 2017</span>
-										<h2><a href="#">Ante mattis<br />
-										interdum dolor</a></h2>
-									</header>
-									<a href="#" class="image fit"><img src="images/pic04.jpg" alt="" /></a>
-									<p>Donec eget ex magna. Interdum et malesuada fames ac ante ipsum primis in faucibus. Pellentesque venenatis dolor imperdiet dolor mattis sagittis magna etiam.</p>
-									<ul class="actions special">
-										<li><a href="#" class="button">Full Story</a></li>
-									</ul>
-								</article> -->
-								<!-- <article>
-									<header>
-										<span class="date">April 14, 2017</span>
-										<h2><a href="#">Tempus sed<br />
-										nulla imperdiet</a></h2>
-									</header>
-									<a href="#" class="image fit"><img src="images/pic05.jpg" alt="" /></a>
-									<p>Donec eget ex magna. Interdum et malesuada fames ac ante ipsum primis in faucibus. Pellentesque venenatis dolor imperdiet dolor mattis sagittis magna etiam.</p>
-									<ul class="actions special">
-										<li><a href="#" class="button">Full Story</a></li>
-									</ul>
-								</article> -->
-								<!-- <article>
-									<header>
-										<span class="date">April 11, 2017</span>
-										<h2><a href="#">Odio magna<br />
-										sed consectetur</a></h2>
-									</header>
-									<a href="#" class="image fit"><img src="images/pic06.jpg" alt="" /></a>
-									<p>Donec eget ex magna. Interdum et malesuada fames ac ante ipsum primis in faucibus. Pellentesque venenatis dolor imperdiet dolor mattis sagittis magna etiam.</p>
-									<ul class="actions special">
-										<li><a href="#" class="button">Full Story</a></li>
-									</ul>
-								</article> -->
-								<!-- <article>
-									<header>
-										<span class="date">April 7, 2017</span>
-										<h2><a href="#">Augue lorem<br />
-										primis vestibulum</a></h2>
-									</header>
-									<a href="#" class="image fit"><img src="images/pic07.jpg" alt="" /></a>
-									<p>Donec eget ex magna. Interdum et malesuada fames ac ante ipsum primis in faucibus. Pellentesque venenatis dolor imperdiet dolor mattis sagittis magna etiam.</p>
-									<ul class="actions special">
-										<li><a href="#" class="button">Full Story</a></li>
-									</ul>
-								</article> -->
-							</section>
+    <!-- ============ PUBLICATIONS ============ -->
+    <section id="publications">
+      <h2>Publications</h2>
 
-						<!-- Footer -->
-							<!-- <footer>
-								<div class="pagination">
-									<!-- <a href="#" class="previous">Prev</a>-->
-									<!-- <a href="#" class="page active">1</a>
-									<a href="#" class="page">2</a>
-									<a href="#" class="page">3</a>
-									<span class="extra">&hellip;</span>
-									<a href="#" class="page">8</a>
-									<a href="#" class="page">9</a>
-									<a href="#" class="page">10</a>
-									<a href="#" class="next">Next</a>
-								</div>
-							</footer> --> -->
+      <article class="pub">
+        <span class="venue venue-accent">ICLR 2027</span>
+        <div>
+          <h3>DisCo: Distillation via Conflict for Weakly Supervised Video Anomaly Detection</h3>
+          <p class="authors"><strong>Anusha Acharya</strong>, Hitesh Sapkota, Qi Yu, Xumin Liu</p>
+          <p class="venue-line">International Conference on Learning Representations (ICLR), 2027</p>
+          <p class="tldr">Why do powerful vision–language models underperform lightweight, weakly
+          supervised anomaly detectors despite their strong reasoning capabilities? We show that
+          the teacher's (VLM's) overall accuracy does not necessarily reflect its utility for knowledge
+          transfer. DisCo exploits semantic–motion complementarity to selectively distill knowledge
+          for events where the VLM is most useful, gaining 6.8 AP points on both UCF-Crime and XD-Violence.</p>
+          <!-- TODO: add links when available, e.g.
+          <p class="pub-links"><a href="#">Paper</a><a href="#">Code</a></p> -->
+        </div>
+      </article>
 
-					</div>
+      <article class="pub">
+        <span class="venue venue-accent">CVPR 2026</span>
+        <div>
+          <h3><a href="https://openaccess.thecvf.com/content/CVPR2026/html/Acharya_The_Road_Less_Seen_Segment_Exploration_for_Weakly_Supervised_Video_CVPR_2026_paper.html">The Road Less Seen: Segment Exploration for Weakly Supervised Video Anomaly Detection</a></h3>
+          <p class="authors"><strong>Anusha Acharya</strong>, Hitesh Sapkota, Qi Yu, Xumin Liu</p>
+          <p class="venue-line">IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR), 2026</p>
+          <p class="tldr">Are state-of-the-art video anomaly detectors solving the right problem?
+          Existing research largely focuses on maximizing AUROC, which we show can be overly
+          optimistic, masking critically low recall at practical false-positive rates. In
+          safety-critical applications, missing an anomaly can be far more costly than a false
+          alarm. To address this gap, we introduce a dual exploration strategy that improves
+          recall at 3% FPR from 21.2% to 33.6% on UCF-Crime.</p>
+          <p class="pub-links"><a href="https://openaccess.thecvf.com/content/CVPR2026/html/Acharya_The_Road_Less_Seen_Segment_Exploration_for_Weakly_Supervised_Video_CVPR_2026_paper.html">Paper</a><!-- TODO: add Code link --></p>
+        </div>
+      </article>
 
-				<!-- Footer -->
-					<!-- <footer id="footer">
-						<section>
-							<form method="post" action="#">
-								<div class="fields">
-									<div class="field">
-										<label for="name">Name</label>
-										<input type="text" name="name" id="name" />
-									</div>
-									<div class="field">
-										<label for="email">Email</label>
-										<input type="text" name="email" id="email" />
-									</div>
-									<div class="field">
-										<label for="message">Message</label>
-										<textarea name="message" id="message" rows="3"></textarea>
-									</div>
-								</div>
-								<ul class="actions">
-									<li><input type="submit" value="Send Message" /></li>
-								</ul>
-							</form>
-						</section>
-						<section class="split contact">
-							<section class="alt">
-								<h3>Address</h3>
-								<p>1234 Somewhere Road #87257<br />
-								Nashville, TN 00000-0000</p>
-							</section>
-							<section>
-								<h3>Phone</h3>
-								<p><a href="#">(000) 000-0000</a></p>
-							</section>
-							<section>
-								<h3>Email</h3>
-								<p><a href="#">info@untitled.tld</a></p>
-							</section>
-							<section>
-								<h3>Social</h3>
-								<ul class="icons alt">
-									<li><a href="#" class="icon brands alt fa-twitter"><span class="label">Twitter</span></a></li>
-									<li><a href="#" class="icon brands alt fa-facebook-f"><span class="label">Facebook</span></a></li>
-									<li><a href="#" class="icon brands alt fa-instagram"><span class="label">Instagram</span></a></li>
-									<li><a href="#" class="icon brands alt fa-github"><span class="label">GitHub</span></a></li>
-								</ul>
-							</section>
-						</section>
-					</footer> -->
+    </section>
 
-				<!-- Copyright -->
-					<div id="copyright">
-						<ul><li>&copy; Untitled</li><li>Design: <a href="https://html5up.net">HTML5 UP</a></li></ul>
-					</div>
+    <!-- ============ RESEARCH ============ -->
+    <section id="research">
+      <h2>Research</h2>
+      <p class="section-intro">
+        Surveillance and safety videos are long, and anomalies are rare. Labeling every
+        frame is impossible, so models learn from video-level labels alone. Our work asks
+        how to make these weakly supervised detectors trustworthy at the operating points
+        that actually matter in practice.
+      </p>
+      <div class="cards">
+        <article class="card">
+          <span class="num">01</span>
+          <h3>Exploring what's missed</h3>
+          <p>High AUROC can hide very low recall at practical false-alarm rates. We design
+          exploration strategies that surface the anomalous segments a detector would
+          otherwise overlook.</p>
+        </article>
+        <article class="card">
+          <span class="num">02</span>
+          <h3>Learning from imperfect teachers</h3>
+          <p>Vision–language models know a lot, but not about every anomaly. We study
+          when to trust them, distilling their knowledge only where it actually helps.</p>
+        </article>
+        <article class="card">
+          <span class="num">03</span>
+          <h3>Hearing what vision can't see</h3>
+          <p>Audio can reveal anomalies that vision alone may overlook, but not every sound
+          provides meaningful evidence. We study how to assess modality reliability and exploit
+          complementary information for robust anomaly detection.</p>
+        </article>
+      </div>
+      <p class="interests">
+        <strong>Broader interests:</strong> Uncertainty Estimation · Multimodal LLMs for Video
+        Understanding · Generative Models for Learning under Label Scarcity
+      </p>
+    </section>
 
-			</div>
+    <!-- ============ JOURNEY ============ -->
+    <!-- JOURNEY HIDDEN FOR NOW: remove this line and the closing marker below to show it again
+    <section id="journey">
+      <h2>Journey</h2>
+      <p class="section-intro">From designing turbines in Kathmandu to teaching big data in Rochester.</p>
+      <ol class="timeline">
+        <li>
+          <time>2027</time>
+          <h3>DisCo at ICLR</h3>
+          <p>A second first-author paper at a top venue.</p>
+        </li>
+        <li>
+          <time>2026</time>
+          <h3>First CVPR paper &amp; first time teaching a course</h3>
+          <p>Published <em>The Road Less Seen</em> at CVPR and taught CSCI 620 at RIT as Adjunct Faculty.</p>
+        </li>
+        <li>
+          <time>2024</time>
+          <h3>PhD begins at RIT</h3>
+          <p>Moved to Rochester, NY, to start a PhD in Computing and Information Science with Dr. Xumin Liu.</p>
+        </li>
+        <li>
+          <time>2022 – 2024</time>
+          <h3>R&amp;D Engineer, NSDevil</h3>
+          <p>Led the company's AI work in Nepal with Pulchowk Campus and Kathmandu University,
+          shipping ML features into production learning platforms.</p>
+        </li>
+        <li>
+          <time>2021 – 2022</time>
+          <h3>From fluids to robots</h3>
+          <p>Built YOLO-based navigation for a classroom robot and wrote my capstone on optimal
+          trajectory generation for autonomous wheeled robots.</p>
+        </li>
+        <li>
+          <time>2017</time>
+          <h3>Mechanical Engineering, Pulchowk Campus</h3>
+          <p>B.E. on a full merit scholarship, where early CFD projects on spiral casings and
+          venturimeters first got me hooked on simulation and data.</p>
+        </li>
+      </ol>
+    </section>
+    JOURNEY HIDDEN FOR NOW -->
 
-		<!-- Scripts -->
-			<script src="assets/js/jquery.min.js"></script>
-			<script src="assets/js/jquery.scrollex.min.js"></script>
-			<script src="assets/js/jquery.scrolly.min.js"></script>
-			<script src="assets/js/browser.min.js"></script>
-			<script src="assets/js/breakpoints.min.js"></script>
-			<script src="assets/js/util.js"></script>
-			<script src="assets/js/main.js"></script>
+    <!-- ============ TEACHING & SERVICE ============ -->
+    <section id="teaching">
+      <h2>Teaching &amp; Service</h2>
+      <div class="two-col">
+        <div>
+          <h3 class="sub">Teaching</h3>
+          <ul class="plain">
+            <li><strong>Adjunct Faculty</strong>, CSCI 620 Introduction to Big Data <span class="muted">· RIT · Spring 2026</span></li>
+            <li><strong>Teaching Assistant</strong>, CSCI 605 Advanced Object-Oriented Programming <span class="muted">· RIT · Fall 2025</span></li>
+          </ul>
+        </div>
+        <div>
+          <h3 class="sub">Service</h3>
+          <ul class="plain">
+            <li><strong>Reviewer</strong>, AAAI Conference on Artificial Intelligence <span class="muted">· 2026, 2027</span></li>
+          </ul>
+        </div>
+      </div>
+    </section>
 
-	</body>
+    <!-- ============ LIFE BEFORE ML RESEARCH ============ -->
+    <section id="before">
+      <details class="toggle">
+      <summary><h2>Life Before ML Research</h2><span class="toggle-hint">Click to expand</span></summary>
+      <p class="section-intro">Before machine learning, I studied Mechanical Engineering. Here
+      are some of my class projects in computational fluid dynamics (CFD).</p>
+      <div class="cards projects">
+        <article class="card project">
+          <img src="assets/img/projects/spiral.jpg" alt="CFD simulation of a spiral casing for a Francis turbine" loading="lazy">
+          <time datetime="2020-02-27">Feb 27, 2020</time>
+          <h3>Design of Spiral Casing</h3>
+          <p>Designed a spiral casing for a Francis turbine in SOLIDWORKS and verified
+          conservation of angular momentum with CFD in ANSYS.</p>
+        </article>
+        <article class="card project">
+          <img src="assets/img/projects/cy_low_re.png" alt="Simulated steady flow past a cylinder at low Reynolds number" loading="lazy">
+          <time datetime="2020-07-17">Jul 17, 2020</time>
+          <h3>Steady Flow Past a Cylinder at Low Reynolds Number</h3>
+          <p>Studied the pressure and velocity drop behind a cylinder, where viscous
+          effects dominate and produce drag.</p>
+        </article>
+        <article class="card project">
+          <img src="assets/img/projects/ven.jpg" alt="CFD analysis of pressure drop in a venturimeter" loading="lazy">
+          <time datetime="2019-07-12">Jul 12, 2019</time>
+          <h3>Effect of Geometric Parameters in a Venturimeter</h3>
+          <p>Used CFD to analyze how convergent and divergent cone angles affect pressure
+          drop in a venturimeter.</p>
+        </article>
+      </div>
+      </details>
+    </section>
+
+  </main>
+
+  <footer class="footer">
+    <p>© <span id="year">2026</span> Anusha Acharya · Rochester, NY</p>
+  </footer>
+
+  <script>document.getElementById('year').textContent = new Date().getFullYear();</script>
+</body>
 </html>
