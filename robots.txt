@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://anushaacharya607.github.io/sitemap.xml
